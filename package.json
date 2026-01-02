@@ -1,0 +1,17 @@
+{
+  "name": "worpress1-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "env:start": "wp-env start",
+    "env:stop": "wp-env stop"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@wordpress/env": "^10.37.0"
+  }
+}
